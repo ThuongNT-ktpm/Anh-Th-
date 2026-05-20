@@ -8,11 +8,11 @@ const messageGif = document.getElementById("messageGif");
 // Mảng chứa các tin nhắn và ảnh tương ứng
 const messages = [
   {
-    text: "Chúc Anh Thư buổi tối vui vẻ! 💖",
+    text: "Chúc Phương Thảo buổi tối vui vẻ! 💖",
     gif: "https://i.pinimg.com/originals/d9/4e/ef/d94eef3fc4f4af08ac6ed201017cd4c6.gif",
   },
   {
-    text: "Cảm ơn Cậu đã xem nha 🎀",
+    text: "Cảm ơn vì đã xem nha 🎀",
     gif: "https://i.pinimg.com/originals/33/76/db/3376dbdfc1b6e8b71a2ea7353e4fc0f2.gif",
   },
   {
@@ -20,15 +20,15 @@ const messages = [
     gif: "https://i.pinimg.com/originals/3a/fc/12/3afc12d6744a68594d29eb565c62244c.gif",
   },
   {
-    text: "Bug làm tớ stress, nhưng tin nhắn của cậu lại chạy mượt như code hoàn hảo 🤭.",
+    text: "Có buồn chuyện gì thì mau quên hết đi.",
     gif: "https://i.pinimg.com/originals/6a/ec/ee/6aecee875e4844f34a1539054bf8aa8a.gif",
   },
   {
-    text: "Có được Thư chịu ghép tin là hạnh phúc bao điều 💕",
+    text: "Úm ba la xì bùa quên hết đi 💕",
     gif: "https://i.pinimg.com/originals/be/39/be/be39be7b9b6a02e06f892798063406c8.gif",
   },
   {
-    text: "By Tiến Thương",
+    text: "Mang năng lượng tích cực lại đây",
     gif: "https://i.pinimg.com/originals/be/39/be/be39be7b9b6a02e06f892798063406c8.gif",
   },
 ];
